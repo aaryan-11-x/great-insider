@@ -49,6 +49,14 @@ Insight Shield Platform
     └── Advanced vulnerability clustering
 ```
 
+## 🎥 Demo
+
+Watch our comprehensive demo to see Insight Shield in action:
+
+[![Insight Shield Demo]](https://drive.google.com/file/d/12SJiNiCh-1s1zZA5rPKGaEdJIMCY3lbq/view?usp=drive_link)
+
+*Click the image above to watch the full demo video*
+
 ## 🚀 Quick Start
 
 ### Prerequisites
