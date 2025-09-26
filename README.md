@@ -53,7 +53,7 @@ Insight Shield Platform
 
 Watch our comprehensive demo to see Insight Shield in action:
 
-[![Insight Shield Demo](https://via.placeholder.com/640x360/1e40af/ffffff?text=Insight+Shield+Demo)](https://drive.google.com/file/d/12SJiNiCh-1s1zZA5rPKGaEdJIMCY3lbq/view?usp=drive_link)
+[![Insight Shield Demo](https://img.shields.io/badge/🎥-Watch%20Demo-red?style=for-the-badge&logo=youtube)](https://drive.google.com/file/d/12SJiNiCh-1s1zZA5rPKGaEdJIMCY3lbq/view?usp=drive_link)
 
 *Click the image above to watch the full demo video*
 
